@@ -1,0 +1,25 @@
+{
+  "dataset": "sklearn.datasets.load_diabetes(scaled=False)",
+  "seed": 42,
+  "ridge_alpha": 1.0,
+  "train_size": 353,
+  "excluded_test_size": 89,
+  "cv_folds": 5,
+  "changed_feature": "bmi",
+  "unit_factor": 1000,
+  "mean_cv_mae": {
+    "unscaled_ridge": {
+      "original": 45.03438756254444,
+      "bmi_times_1000": 45.03478086210533
+    },
+    "scaled_ridge": {
+      "original": 44.99887949243906,
+      "bmi_times_1000": 44.99887949243906
+    }
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}
