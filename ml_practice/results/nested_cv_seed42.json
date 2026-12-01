@@ -1,0 +1,60 @@
+{
+  "dataset": "sklearn.datasets.load_diabetes(scaled=False)",
+  "seed": 42,
+  "train_pool_size": 353,
+  "excluded_test_size": 89,
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "evaluation": {
+    "folds": [
+      {
+        "fold": 1,
+        "fit_size": 282,
+        "validation_size": 71,
+        "selected_alpha": 10.0,
+        "inner_selected_cv_mae": 45.11404774693627,
+        "outer_mae": 44.54359846950355
+      },
+      {
+        "fold": 2,
+        "fit_size": 282,
+        "validation_size": 71,
+        "selected_alpha": 1.0,
+        "inner_selected_cv_mae": 44.018359833978714,
+        "outer_mae": 48.20803730758352
+      },
+      {
+        "fold": 3,
+        "fit_size": 282,
+        "validation_size": 71,
+        "selected_alpha": 10.0,
+        "inner_selected_cv_mae": 45.51141568166683,
+        "outer_mae": 42.25620612112055
+      },
+      {
+        "fold": 4,
+        "fit_size": 283,
+        "validation_size": 70,
+        "selected_alpha": 10.0,
+        "inner_selected_cv_mae": 44.833984769478874,
+        "outer_mae": 44.7872666559084
+      },
+      {
+        "fold": 5,
+        "fit_size": 283,
+        "validation_size": 70,
+        "selected_alpha": 10.0,
+        "inner_selected_cv_mae": 45.26131811837869,
+        "outer_mae": 45.379185186998264
+      }
+    ],
+    "outer_mae_mean": 45.03485874822286,
+    "outer_mae_std": 1.9084638741014999,
+    "pooled_outer_mae": 45.03458471324704
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}
